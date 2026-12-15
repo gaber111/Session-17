@@ -1,0 +1,432 @@
+/* =========================================================
+   Final Bootstrap task - my own styles
+   Loaded after bootstrap.min.css, so anything here wins.
+   ========================================================= */
+
+:root {
+    --page-bg: #0b0d0f;
+    --nav-bg: #090b0c;
+    --card-bg: #0f1214;
+    --line: #23272b;
+    --text-muted: #a3a9af;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: #fff;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+}
+
+/* ---------------- Navbar ---------------- */
+
+.site-nav {
+    background-color: var(--nav-bg);
+    border-bottom: 1px solid #14171a;
+    min-height: 64px;
+    padding: 0;
+}
+
+.site-nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+.site-nav-links {
+    flex-direction: row;
+    gap: 44px;
+}
+
+.site-nav-links .nav-link {
+    color: #e3e5e7;
+    font-size: 16px;
+    padding: 0;
+}
+
+.site-nav-links .nav-link:hover,
+.site-nav-links .nav-link.active {
+    color: #fff;
+}
+
+/* Bootstrap 6 puts a pill behind the active link; the design has none */
+.site-nav-links .nav-link.active {
+    background-color: transparent;
+}
+
+/* ---------------- Hero carousel ---------------- */
+
+.hero-slide {
+    height: 634px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+}
+
+/* Dark layer over the photo so the white text stays readable */
+.hero-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .58), rgba(0, 0, 0, .30) 45%, rgba(0, 0, 0, .62));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 640px;
+    padding: 0 16px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, .88);
+    margin-bottom: 24px;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* ---------------- Carousel controls ---------------- */
+
+.hero-arrows {
+    display: flex;
+    gap: 8px;
+}
+
+.hero-arrow {
+    width: 33px;
+    height: 33px;
+    border-radius: 8px;
+    background-color: rgba(18, 20, 22, .72);
+    border: 1px solid rgba(255, 255, 255, .22);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color .2s ease, border-color .2s ease;
+}
+
+.hero-arrow:hover {
+    background-color: rgba(44, 48, 52, .92);
+    border-color: rgba(255, 255, 255, .4);
+}
+
+.carousel-icon-prev,
+.carousel-icon-next {
+    --bs-carousel-control-icon-width: 12px;
+}
+
+.carousel-indicators {
+    align-items: center;
+}
+
+.carousel-indicators [data-bs-slide-to] {
+    width: 8px;
+    height: 8px;
+    border-width: 1px;
+}
+
+.carousel-indicators [data-bs-slide-to].active {
+    width: 30px;
+}
+
+/* ---------------- Cards ---------------- */
+
+.cards-section {
+    padding: 45px 0 58px;
+}
+
+.cards-section .container {
+    max-width: 1320px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: none;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 281px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 16px 20px 16px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.card-btn-full {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.card-btn-text {
+    padding-inline: 0;
+}
+
+.card-btn-small {
+    display: inline-block;
+    width: auto;
+}
+
+/* ---------------- Small screens ---------------- */
+
+@media (max-width: 767.98px) {
+    .site-nav-inner {
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding: 10px 14px;
+    }
+
+    .navbar-brand {
+        font-size: 16px;
+    }
+
+    .site-nav-links {
+        gap: 14px;
+    }
+
+    .site-nav-links .nav-link {
+        font-size: 13px;
+    }
+
+    .hero-slide {
+        height: 420px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .card-img-top {
+        height: 240px;
+    }
+}
+
+/* =========================================================
+   PERSONAL TOUCH LAYER  -  added on top of the task design
+   ---------------------------------------------------------
+   Nothing above this line was changed: the navbar, the three
+   carousel slides, the three cards with their three button
+   styles and the one-card-per-row mobile layout are exactly
+   the task version.
+
+   Everything here is decoration and can be removed safely:
+   delete this block and the "PERSONAL TOUCH LAYER" part of
+   js/script.js, drop the one <footer> line from index.html,
+   and the page is back to the plain task build.
+
+   All motion is switched off for visitors who ask their
+   system for reduced motion, and nothing here hides content
+   unless JavaScript is running (see .js-reveal below).
+   ========================================================= */
+
+/* --- 1. The navbar stays on top and gains a soft glass edge
+       once the page is scrolled --- */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    transition: background-color .3s ease, box-shadow .3s ease, backdrop-filter .3s ease;
+}
+
+.site-nav.is-scrolled {
+    background-color: rgba(9, 11, 12, .72);
+    -webkit-backdrop-filter: blur(12px) saturate(140%);
+    backdrop-filter: blur(12px) saturate(140%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+
+/* --- 2. Cards: a quiet reveal on the way in, a small lift on
+       hover, and a slow zoom inside the photo --- */
+.card {
+    transition: opacity .6s ease, transform .6s cubic-bezier(.2, .7, .2, 1),
+                border-color .3s ease, box-shadow .3s ease;
+}
+
+.card-img-top {
+    transition: transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+
+.card:hover,
+.card:focus-within {
+    border-color: #313841;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* only active while the script has put .js-reveal on <html> */
+    .js-reveal .card {
+        opacity: 0;
+        transform: translateY(18px);
+        transition-delay: var(--reveal-delay, 0s);
+    }
+
+    .js-reveal .card.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .js-reveal .card.is-visible:hover {
+        transform: translateY(-6px);
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .card:hover .card-img-top {
+        transform: scale(1.04);
+    }
+}
+
+/* --- 3. A thin sheen across the filled buttons --- */
+.btn-solid {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.btn-solid::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .26) 48%, transparent 66%);
+    transform: translateX(-130%);
+    transition: transform .75s ease;
+    pointer-events: none;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .btn-solid:hover::after {
+        transform: translateX(130%);
+    }
+}
+
+/* --- 4. Controls that answer the pointer --- */
+@media (prefers-reduced-motion: no-preference) {
+    .hero-arrow {
+        transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .hero-arrow:hover {
+        transform: translateY(-2px);
+    }
+
+    .carousel-indicators [data-bs-slide-to] {
+        transition: width .3s ease, background-color .3s ease, border-color .3s ease;
+    }
+}
+
+/* --- 5. Focus rings that fit the dark theme --- */
+.btn:focus-visible,
+.hero-arrow:focus-visible,
+.carousel-indicators button:focus-visible,
+.site-nav-links .nav-link:focus-visible {
+    outline: 2px solid rgba(120, 170, 255, .75);
+    outline-offset: 3px;
+}
+
+/* --- 6. Selection colour and scrollbar --- */
+::selection {
+    background: rgba(13, 110, 253, .35);
+    color: #fff;
+}
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #2a3038 transparent;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0d0f;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #262c33;
+    border: 2px solid #0b0d0f;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #333b44;
+}
+
+/* --- 7. The signature line --- */
+.site-footer {
+    padding: 22px 16px 26px;
+    border-top: 1px solid #14181c;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 12.5px;
+    letter-spacing: .2px;
+    color: #6f777f;
+}
+
+.site-footer strong {
+    color: #c8ced4;
+    font-weight: 600;
+}
+
+.site-footer .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin: 0 9px 2px;
+    border-radius: 50%;
+    background: #0d6efd;
+    vertical-align: middle;
+}

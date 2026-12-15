@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Name | Final Bootstrap Task</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- Bootstrap 6 (Alpha 2) - local copy, loaded before my own file -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- My own styles: always the last one -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= Navbar ================= -->
+    <nav class="navbar site-nav">
+        <div class="container-fluid site-nav-inner">
+            <a class="navbar-brand" href="#">Brand Name</a>
+
+            <ul class="nav site-nav-links">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ================= Hero carousel ================= -->
+    <section class="hero">
+        <div id="heroCarousel" class="carousel carousel-overlay hero-carousel">
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide" style="background-image:url('img/slide-1.jpg')">
+                        <div class="hero-content">
+                            <h1>Hello From My First Slide</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt consequuntur facere
+                                quisquam earum vero dolorum.</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-solid theme-primary" href="#">Details</a>
+                                <a class="btn btn-outline theme-danger" href="#">About us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background-image:url('img/slide-2.jpg')">
+                        <div class="hero-content">
+                            <h1>Hello From My Second Slide</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt consequuntur facere
+                                quisquam earum vero dolorum.</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-solid theme-primary" href="#">Details</a>
+                                <a class="btn btn-outline theme-danger" href="#">About us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background-image:url('img/slide-3.jpg')">
+                        <div class="hero-content">
+                            <h1>Hello From My Third Slide</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt consequuntur facere
+                                quisquam earum vero dolorum.</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-solid theme-primary" href="#">Details</a>
+                                <a class="btn btn-outline theme-danger" href="#">About us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arrows on the left, indicators on the right -->
+            <div class="carousel-overlay-controls">
+                <div class="hero-arrows">
+                    <button class="hero-arrow" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+                        aria-label="Previous slide">
+                        <span class="carousel-icon-prev"></span>
+                    </button>
+                    <button class="hero-arrow" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+                        aria-label="Next slide">
+                        <span class="carousel-icon-next"></span>
+                    </button>
+                </div>
+
+                <div class="carousel-indicators">
+                    <button type="button" class="active" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                        aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= Cards ================= -->
+    <section class="cards-section">
+        <div class="container">
+            <div class="row cards-row gy-4">
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <img src="img/card-1.jpg" class="card-img-top" alt="Canyon rocks at sunset">
+                        <div class="card-body">
+                            <h2 class="card-title">Card title</h2>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card's content.</p>
+                            <a href="#" class="btn btn-solid theme-primary card-btn-full">Go somewhere</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <img src="img/card-2.jpg" class="card-img-top" alt="Sea between two cliffs">
+                        <div class="card-body">
+                            <h2 class="card-title">Card title</h2>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card's content.</p>
+                            <a href="#" class="btn btn-text theme-primary card-btn-text">Go somewhere</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <img src="img/card-3.jpg" class="card-img-top" alt="Sea waves">
+                        <div class="card-body">
+                            <h2 class="card-title">Card title</h2>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card's content.</p>
+                            <a href="#" class="btn btn-solid theme-primary card-btn-small">Go somewhere</a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature line - part of the personal touch layer, safe to delete -->
+    <footer class="site-footer">
+        <p>Crafted by <strong>Ahmed Gaber</strong><span class="dot"></span>Session 17 &middot; Bootstrap 6</p>
+    </footer>
+
+    <!-- My own script: imports the Bootstrap 6 bundle and adds my behaviour -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
