@@ -6,6 +6,10 @@ Session 17: the final Bootstrap task - a complete dark page built from the compo
 
 A finished page: a dark navbar with a brand and four links, a three-slide hero carousel with overlay text, two buttons, prev/next arrows and indicators, and a row of three cards whose buttons are deliberately styled three different ways (filled, text-only, small filled). One card per row on phones. A small extra layer adds a sticky glass navbar, a staggered card reveal, a sheen on the filled buttons and a signature line.
 
+## Screenshot
+
+![Session 17 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, Bootstrap 6.0.0-alpha.2 (local CSS and JS bundle, loaded as an ES module with a CDN fallback), custom CSS, vanilla JavaScript.
