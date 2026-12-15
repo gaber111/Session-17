@@ -430,3 +430,25 @@ html {
     background: #0d6efd;
     vertical-align: middle;
 }
+
+/* =========================================================
+   Responsive fixes - added after the session was handed in.
+   Desktop rules above are untouched. At 360px the last nav
+   link dropped to a second line; this tightens the gaps just
+   enough to keep the bar on one line.
+   ========================================================= */
+@media (max-width: 400px) {
+    .site-nav-inner {
+        padding: 10px 12px;
+    }
+
+    .site-nav-links {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .site-nav-links .nav-link {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+}
