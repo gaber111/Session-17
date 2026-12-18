@@ -452,3 +452,26 @@ html {
         white-space: nowrap;
     }
 }
+
+/* btn btn-link keeps the anchor look of the middle card button,
+   the design shows no underline */
+.card-btn-text {
+    text-decoration: none;
+}
+
+/* form-control inside the card: the lecturer asked for a form control in
+   the card (form-control + form-control-lg). Kept compact so the card
+   still matches the task design. */
+.card-input {
+    max-width: 220px;
+    font-size: .9rem;
+    padding: .35rem .75rem;
+    margin-bottom: 12px;
+    background-color: transparent;
+    border-color: var(--line);
+    color: #fff;
+}
+
+.card-input::placeholder {
+    color: #7b8288;
+}
