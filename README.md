@@ -68,7 +68,7 @@ Open `http://localhost:8000/` in a browser. No build step or package installatio
 ### Repository and other links
 
 - Repository: https://github.com/gaber111/Session-17
-- GitHub Pages: https://gaber111.github.io/Session-17/ (published, but currently flagged by Google Safe Browsing; do not use this as the demo link)
+- GitHub Pages: https://gaber111.github.io/Session-17/ (published, but currently serves an older page version and is flagged by Google Safe Browsing)
 - Netlify manual deploy: not published yet.
 
-Use the Vercel or Netlify link for the demo.
+Use Vercel or Netlify from GitHub for the current demo.
